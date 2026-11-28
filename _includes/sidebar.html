@@ -5,7 +5,7 @@
 <p class="profile-name">{{ site.name }}</p>
 <p class="profile-title">{{ site.title }}</p>
 <p class="profile-institution">{{ site.institution }}</p>
-<div class="profile-links">
+<div class="profile-links" style="margin-bottom: 0; padding-bottom: 0;">
 {% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" class="icon-link" title="Google Scholar" aria-label="Google Scholar" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true" style="font-size: 1.25rem;"></i></a>{% endif %}
 {% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" class="icon-link" title="LinkedIn" aria-label="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin" aria-hidden="true" style="font-size: 1.25rem;"></i></a>{% endif %}
 {% if site.links.orcid and site.links.orcid != "" %}<a href="{{ site.links.orcid }}" class="icon-link" title="ORCID" aria-label="ORCID">{% include icon.html name="orcid" %}</a>{% endif %}
@@ -14,13 +14,6 @@
 {% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}" class="icon-link" title="ResearchGate" aria-label="ResearchGate">{% include icon.html name="researchgate" %}</a>{% endif %}
 {% if site.links.twitter and site.links.twitter != "" %}<a href="{{ site.links.twitter }}" class="icon-link" title="Twitter" aria-label="Twitter">{% include icon.html name="x-twitter" %}</a>{% endif %}
 </div>
-{% if site.data.pi[0].education %}
-<ul style="text-align: left; margin-top: var(--space-4); list-style: none; padding-left: 0;">
-{% for education in site.data.pi[0].education %}
-<li style="font-size: 0.875rem; color: var(--text-secondary); padding: var(--space-1) 0;">{{ education | replace: "-","&#8211;" }}</li>
-{% endfor %}
-</ul>
-{% endif %}
 </div>
 
 <div class="section-card" style="margin-top: var(--space-6);">
