@@ -9,7 +9,7 @@ permalink: /
 
 I am an applied econometrician fascinated by using data to draw inferences and explore economic questions. My empirical and theoretical work covers a wide range of pricing questions, including pricing under uncertainty, peak-load and dynamic pricing, refund contracts, dynamic price discrimination, spatial competition, asymmetric pricing, bundling, loyalty programs, and price explosiveness and bubbles. My work extends to real estate markets, financial markets, political economy, and information systems.
 
-I have published more than 35 peer-reviewed articles in *Financial Times* Top 50 and other leading academic journals. My research has been recognized with several honors, including the Georgescu-Roegen Prize, and has been featured in *The Washington Post*, international media, and front-page coverage in Bolivia.
+I have published more than 35 peer-reviewed articles, including *Financial Times* Top 50 publications and papers in other leading academic journals. My research has been recognized with several honors, including the Georgescu-Roegen Prize, and has been featured in *The Washington Post*, international media, and front-page coverage in Bolivia.
 
 I hold a Ph.D. and M.A. in Economics from Texas A&M University. I am Professor of Economics and Associate Director of the School of Economics & Finance in the Robert C. Vackar College of Business & Entrepreneurship at The University of Texas Rio Grande Valley, where I regularly teach undergraduate and Ph.D. econometrics. I previously served as Director of the college’s Ph.D. program. I have also served as Vice President and President of the Society of Bolivian Economists and am a Member of the Bolivian Academy of Economic Sciences.
 
