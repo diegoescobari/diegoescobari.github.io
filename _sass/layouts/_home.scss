@@ -132,11 +132,13 @@
   }
 }
 
-// Green-shaded bio box
+
+// Neutral shaded bio box (matching teaching cards)
 .bio-callout {
-  background-color: var(--accent-light);
-  border-left: none !important;
-  border-radius: var(--radius-md);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
   padding: var(--space-6);
   margin-bottom: var(--space-8);
 
