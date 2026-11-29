@@ -135,6 +135,7 @@
 // Green-shaded bio box
 .bio-callout {
   background-color: var(--accent-light);
+  border-left: none !important;
   border-radius: var(--radius-md);
   padding: var(--space-6);
   margin-bottom: var(--space-8);
