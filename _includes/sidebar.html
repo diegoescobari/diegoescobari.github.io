@@ -14,6 +14,16 @@
 {% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}" class="icon-link" title="ResearchGate" aria-label="ResearchGate">{% include icon.html name="researchgate" %}</a>{% endif %}
 {% if site.links.twitter and site.links.twitter != "" %}<a href="{{ site.links.twitter }}" class="icon-link" title="Twitter" aria-label="Twitter">{% include icon.html name="x-twitter" %}</a>{% endif %}
 </div>
+<div class="d-flex d-md-none justify-content-center align-items-center" style="gap: var(--space-2); margin-top: var(--space-4);">
+  <button class="search-toggle" aria-label="Search site" onclick="document.getElementById('searchToggle').click()">
+    {% include icon.html name="search" %}
+  </button>
+  {% unless site.dark_mode == false %}
+  <button class="dark-mode-toggle" aria-label="Toggle dark mode" onclick="document.getElementById('darkModeToggle').click()">
+    {% include icon.html name="sun" %}
+  </button>
+  {% endunless %}
+</div>
 </div>
 
 <div class="section-card" style="margin-top: var(--space-6);">
