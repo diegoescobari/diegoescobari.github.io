@@ -4,7 +4,7 @@
 
 .home-grid {
   display: grid;
-  grid-template-columns: 1fr 340px;
+  grid-template-columns: 340px 1fr;
   gap: var(--space-12);
   align-items: start;
 
@@ -16,6 +16,11 @@
 
 .home-content {
   min-width: 0;
+  order: 2;
+
+  @media (max-width: 768px) {
+    order: 0;
+  }
 
   h3:first-child {
     margin-top: 0;
