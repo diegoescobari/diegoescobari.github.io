@@ -131,3 +131,21 @@
     line-height: 1.5;
   }
 }
+
+// Green-accented bio box
+.bio-callout {
+  background-color: var(--accent-light);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: var(--space-6);
+  margin-bottom: var(--space-8);
+
+  p {
+    color: var(--text-primary);
+    line-height: 1.75;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
