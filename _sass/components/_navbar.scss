@@ -101,33 +101,60 @@
 }
 
 @media (max-width: 767px) {
+  .navbar {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  // Hides "DE Diego Escobari" on mobile so the bar matches your screenshot
+  // (delete these 3 lines if you want to keep your name in the mobile bar)
+  .navbar-brand {
+    display: none;
+  }
+
   .navbar-collapse {
-    padding: var(--space-4) 0;
-    border-top: 1px solid var(--border-color);
-    margin-top: var(--space-3);
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    margin-top: 0;
+    border-top: none;
   }
 
   .navbar-nav {
+    display: flex;
+    flex-direction: row !important;
+    flex-wrap: nowrap;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
     gap: var(--space-1);
+    scrollbar-width: none; // Firefox
+
+    &::-webkit-scrollbar {
+      display: none; // Chrome & Safari
+    }
   }
 
   .nav-link {
-    padding: var(--space-3) var(--space-4) !important;
-    border-radius: var(--radius-md);
-    font-size: 0.9375rem !important;
+    padding: var(--space-2) var(--space-2) !important;
+    font-size: 0.8125rem !important;
+    white-space: nowrap;
 
     &.active::after {
-      display: none;
-    }
-
-    &.active {
-      background-color: var(--accent-light);
+      left: var(--space-2);
+      right: var(--space-2);
     }
   }
 
+  // Keeps the search & theme icons pinned on the right without wrapping
   .d-flex.align-items-center {
-    padding-top: var(--space-3);
-    border-top: 1px solid var(--border-color);
-    margin-top: var(--space-3);
+    flex-shrink: 0;
+    margin-left: var(--space-2);
+    padding-top: 0;
+    border-top: none;
+    margin-top: 0;
   }
 }
