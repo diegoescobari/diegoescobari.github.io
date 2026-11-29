@@ -9,7 +9,7 @@ permalink: /teaching/
 <div class="research-grid">
 
 <div class="research-card">
-<img src="{{ '/images/research/slide_me.jpg' | relative_url }}" class="research-thumb" width="600" height="300" alt="Fall 2026 Office Hours">
+<img src="{{ '/images/research/officehours.jpg' | relative_url }}" class="research-thumb" width="1684" height="1069" alt="Fall 2026 Office Hours">
 <div class="research-body">
 <h2 class="research-title">Fall 2026 Office Hours</h2>
 <p class="research-desc">TR 10:00 a.m. – 12:00 p.m. and by appointment.</p>
