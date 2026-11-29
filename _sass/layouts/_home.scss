@@ -132,11 +132,10 @@
   }
 }
 
-// Green-accented bio box
+// Green-shaded bio box
 .bio-callout {
   background-color: var(--accent-light);
-  border-left: 4px solid var(--accent);
-  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  border-radius: var(--radius-md);
   padding: var(--space-6);
   margin-bottom: var(--space-8);
 
