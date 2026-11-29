@@ -11,6 +11,20 @@
   @media (max-width: 768px) {
     grid-template-columns: 1fr;
     gap: var(--space-8);
+
+    // Unwrap the sidebar on mobile so its two cards can be ordered separately
+    > :not(.home-content) {
+      display: contents;
+    }
+
+    .profile-card {
+      order: 1;
+    }
+
+    .section-card {
+      order: 3;
+      margin-top: 0 !important;
+    }
   }
 }
 
