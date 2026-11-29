@@ -3,9 +3,10 @@ title: "Home"
 layout: homelay
 permalink: /
 ---
-
+<div class="bio-callout" markdown="1">
 <h1 class="home-hero">{{ site.name }}</h1>
 <p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
+</div>
 
 I am an applied econometrician fascinated by using data to draw inferences and explore economic questions. My empirical and theoretical work covers a wide range of pricing questions, including pricing under uncertainty, peak-load and dynamic pricing, refund contracts, dynamic price discrimination, spatial competition, asymmetric pricing, bundling, loyalty programs, and price explosiveness and bubbles. My work extends to real estate markets, financial markets, political economy, and information systems.
 
