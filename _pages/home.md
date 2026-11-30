@@ -7,11 +7,6 @@ permalink: /
   <img src="{{ '/images/LaPaz.jpg' | relative_url }}" alt="La Paz">
 </div>
 
-<div class="banner-frame">
-<img src="/images/LaPaz.jpg" alt="La Paz" width="1400" height="449" loading="lazy" />
-<div class="banner-caption">La Paz, Bolivia.</div>
-</div>
-
 <div class="bio-callout" markdown="1">
   
 <h1 class="home-hero">{{ site.name }}</h1>
