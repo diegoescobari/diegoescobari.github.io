@@ -3,10 +3,11 @@ title: "Home"
 layout: homelay
 permalink: /
 ---
+<!--
 <div class="banner-frame">
   <img src="{{ '/images/LaPaz.jpg' | relative_url }}" alt="La Paz">
 </div>
-
+-->
 <div class="bio-callout" markdown="1">
   
 <h1 class="home-hero">{{ site.name }}</h1>
