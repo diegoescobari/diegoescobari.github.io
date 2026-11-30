@@ -40,8 +40,10 @@
 
 <!-- Bolivia Banner -->
 {% if page.url == '/' %}
-<div class="full-width-banner">
-  <img src="{{ '/images/bolivia.jpg' | relative_url }}" alt="La Paz, Bolivia">
+<div class="container top-banner-container" style="max-width: var(--container-max);">
+  <div class="banner-frame top-banner">
+    <img src="{{ '/images/bolivia.jpg' | relative_url }}" alt="La Paz, Bolivia">
+  </div>
 </div>
 {% endif %}
 
