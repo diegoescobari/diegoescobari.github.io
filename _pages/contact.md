@@ -11,12 +11,6 @@ permalink: /contact/
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-**Diego Escobari**  
-Professor & Associate Director  
-School of Economics and Finance  
-Robert C. Vackar College of Business and Entrepreneurship  
-The University of Texas Rio Grande Valley  
-
 <ul class="contact-details">
 <li class="contact-address"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>1201 W. University Drive<br>Edinburg, TX 78539, USA</span></li>
 <li><i class="fa-solid fa-building" aria-hidden="true"></i><span>Office: BUSA 218D</span></li>
