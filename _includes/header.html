@@ -38,6 +38,13 @@
   </div>
 </nav>
 
+<!-- Bolivia Banner -->
+{% if page.url == '/' %}
+<div class="full-width-banner">
+  <img src="{{ '/images/bolivia.jpg' | relative_url }}" alt="La Paz, Bolivia">
+</div>
+{% endif %}
+
 <!-- Search overlay -->
 <div class="search-overlay" id="searchOverlay">
 <div class="search-modal">
