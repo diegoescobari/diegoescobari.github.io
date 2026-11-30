@@ -2,9 +2,11 @@
 <a href="{{ '/cv/' | relative_url }}">
 <img src="{{ site.photo | prepend: '/images/' | relative_url }}" class="profile-photo" style="border-radius: 0; width: 200px; height: 294px;" alt="{{ site.name }}" width="200" height="200" fetchpriority="high">
 </a>
+<!--
 <p class="profile-name">{{ site.name }}</p>
 <p class="profile-title">{{ site.title }}</p>
 <p class="profile-institution">{{ site.institution }}</p>
+-->
 <div class="profile-links" style="margin-bottom: 0; padding-bottom: 0;">
 {% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" class="icon-link" title="Google Scholar" aria-label="Google Scholar" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true" style="font-size: 1.25rem;"></i></a>{% endif %}
 {% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" class="icon-link" title="LinkedIn" aria-label="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin" aria-hidden="true" style="font-size: 1.25rem;"></i></a>{% endif %}
