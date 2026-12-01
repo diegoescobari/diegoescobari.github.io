@@ -34,7 +34,7 @@ permalink: /teaching/
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/MoneySmall.jpg' | relative_url }}" class="research-thumb" width="832" height="448" alt="Money and Banking">
+<img src="{{ '/images/MoneySmall.jpg' | relative_url }}" class="research-thumb" width="832" height="448" alt="Money and Banking">
 <div class="research-body">
 <h2 class="research-title">Money and Banking</h2>
 <p class="research-desc">Examines the origins, nature, and economic role of money, banking, and financial markets across national and international economies. The course explores financial institutions that facilitate exchange and covers core concepts including interest rates, central banking, stocks, bonds, and foreign exchange.</p>
@@ -42,7 +42,7 @@ permalink: /teaching/
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/MetricsSmall.jpg' | relative_url }}" class="research-thumb" width="1164" height="708" alt="Undergraduate Econometrics">
+<img src="{{ '/images/MetricsSmall.jpg' | relative_url }}" class="research-thumb" width="1164" height="708" alt="Undergraduate Econometrics">
 <div class="research-body">
 <h2 class="research-title">Undergraduate Econometrics</h2>
 <p class="research-desc">An introductory course applying mathematical and statistical tools to interpret economic phenomena and estimate economic relationships. Students develop practical skills in building simple and multiple regression models, applying core econometric techniques to real-world economic data using specialized econometrics software.</p>
@@ -50,7 +50,7 @@ permalink: /teaching/
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/TimeSmall.jpg' | relative_url }}" class="research-thumb" width="1003" height="526" alt="Business and Econ Forecasting">
+<img src="{{ '/images/TimeSmall.jpg' | relative_url }}" class="research-thumb" width="1003" height="526" alt="Business and Econ Forecasting">
 <div class="research-body">
 <h2 class="research-title">Business and Econ Forecasting</h2>
 <p class="research-desc">Empirical application of econometric techniques to forecasting in business and economics. Starting from regression, model specification, and hypothesis testing, the course examines modern forecasting methods. Students learn to analyze time series data and build models incorporating trend, seasonal, and cyclical components.</p>
