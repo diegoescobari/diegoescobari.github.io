@@ -69,6 +69,12 @@
     <img src="{{ '/images/teaching.jpg' | relative_url }}" alt="Teaching banner">
   </div>
 </div>
+{% elsif page.url == '/contact/' %}
+<div class="container top-banner-container subpage-banner" style="max-width: var(--container-max);">
+  <div class="banner-frame top-banner">
+    <img src="{{ '/images/utrgv.jpg' | relative_url }}" alt="Contact banner">
+  </div>
+</div>
 {% endif %}
 
 
