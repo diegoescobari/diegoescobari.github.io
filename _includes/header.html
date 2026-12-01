@@ -46,24 +46,26 @@
   </div>
 </div>
 {% elsif page.url == '/presentations/' %}
-<div class="container top-banner-container" style="max-width: var(--container-max);">
+<div class="container top-banner-container subpage-banner" style="max-width: var(--container-max);">
   <div class="banner-frame top-banner">
-    <img src="{{ '/images/talks.jpg' | relative_url }}" alt="Landmarks from presentation cities">
+    <img src="{{ '/images/talks-banner.jpg' | relative_url }}" alt="Landmarks from presentation cities">
   </div>
 </div>
 {% elsif page.url == '/research/' %}
-<div class="container top-banner-container" style="max-width: var(--container-max);">
+<div class="container top-banner-container subpage-banner" style="max-width: var(--container-max);">
   <div class="banner-frame top-banner">
-    <img src="{{ '/images/figures.jpg' | relative_url }}" alt="Research banner">
+    <img src="{{ '/images/research-banner.jpg' | relative_url }}" alt="Research banner">
   </div>
 </div>
-{% elsif page.url == '/cv/' %}
-<div class="container top-banner-container" style="max-width: var(--container-max);">
+{% elsif page.url == '/cv/' or page.url == '/c.v./' %}
+<div class="container top-banner-container subpage-banner" style="max-width: var(--container-max);">
   <div class="banner-frame top-banner">
-    <img src="{{ '/images/equations.jpg' | relative_url }}" alt="Curriculum Vitae banner">
+    <img src="{{ '/images/cv-banner.jpg' | relative_url }}" alt="Curriculum Vitae banner">
   </div>
 </div>
 {% endif %}
+
+
 
 <!-- Search overlay -->
 <div class="search-overlay" id="searchOverlay">
