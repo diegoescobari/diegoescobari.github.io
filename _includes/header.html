@@ -45,6 +45,12 @@
     <img src="{{ '/images/bolivia.jpg' | relative_url }}" alt="La Paz, Bolivia">
   </div>
 </div>
+{% elsif page.url == '/presentations/' %}
+<div class="container top-banner-container" style="max-width: var(--container-max);">
+  <div class="banner-frame top-banner">
+    <img src="{{ '/images/talks.jpg' | relative_url }}" alt="Landmarks from presentation cities">
+  </div>
+</div>
 {% endif %}
 
 <!-- Search overlay -->
