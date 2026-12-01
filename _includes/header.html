@@ -54,17 +54,22 @@
 {% elsif page.url == '/research/' %}
 <div class="container top-banner-container subpage-banner" style="max-width: var(--container-max);">
   <div class="banner-frame top-banner">
-    <img src="{{ '/images/figures.jpg' | relative_url }}" alt="Research banner">
+    <img src="{{ '/images/equations.jpg' | relative_url }}" alt="Research banner">
   </div>
 </div>
 {% elsif page.url == '/cv/' or page.url == '/c.v./' %}
 <div class="container top-banner-container subpage-banner" style="max-width: var(--container-max);">
   <div class="banner-frame top-banner">
-    <img src="{{ '/images/equations.jpg' | relative_url }}" alt="Curriculum Vitae banner">
+    <img src="{{ '/images/pictures.jpg' | relative_url }}" alt="Curriculum Vitae banner">
+  </div>
+</div>
+{% elsif page.url == '/teaching/' %}
+<div class="container top-banner-container subpage-banner" style="max-width: var(--container-max);">
+  <div class="banner-frame top-banner">
+    <img src="{{ '/images/teaching.jpg' | relative_url }}" alt="Teaching banner">
   </div>
 </div>
 {% endif %}
-
 
 
 <!-- Search overlay -->
