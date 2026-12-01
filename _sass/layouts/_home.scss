@@ -184,6 +184,21 @@
     padding-top: 0;
   }
 }
+
+/* Tighten top gap between navbar and heading on subpages */
+
+body:not(.home) main,
+body:not(.home) .page-content,
+body:not(.home) .container > :first-child {
+  padding-top: 1rem;
+  margin-top: 0;
+}
+
+body:not(.home) h1:first-child,
+body:not(.home) .page-title,
+body:not(.home) .section-heading:first-child {
+  margin-top: 0.25rem;
+}
   
 
 
