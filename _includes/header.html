@@ -51,6 +51,18 @@
     <img src="{{ '/images/talks.jpg' | relative_url }}" alt="Landmarks from presentation cities">
   </div>
 </div>
+{% elsif page.url == '/research/' %}
+<div class="container top-banner-container" style="max-width: var(--container-max);">
+  <div class="banner-frame top-banner">
+    <img src="{{ '/images/figures.jpg' | relative_url }}" alt="Research banner">
+  </div>
+</div>
+{% elsif page.url == '/cv/' %}
+<div class="container top-banner-container" style="max-width: var(--container-max);">
+  <div class="banner-frame top-banner">
+    <img src="{{ '/images/equations.jpg' | relative_url }}" alt="Curriculum Vitae banner">
+  </div>
+</div>
 {% endif %}
 
 <!-- Search overlay -->
