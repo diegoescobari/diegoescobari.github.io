@@ -198,9 +198,19 @@ document.addEventListener("DOMContentLoaded", function () {
     return `${start}-${end}`;
   }
 
-  const maps = { topic: new Map(), method: new Map(), year: new Map(), other: new Map() };
+const maps = { topic: new Map(), method: new Map(), year: new Map(), other: new Map() };
 
   entries.forEach(entry => {
+    const actions = entry.querySelector(".pub-actions");
+    const tags = entry.querySelector(".pub-tags");
+    if (actions && tags && !actions.parentElement.classList.contains("pub-meta-row")) {
+      const row = document.createElement("div");
+      row.className = "pub-meta-row";
+      actions.parentNode.insertBefore(row, actions);
+      row.appendChild(actions);
+      row.appendChild(tags);
+    }
+
     const interval = getYearInterval(entry.dataset.year);
     entry.dataset.yearInterval = interval;
     if (interval) {
