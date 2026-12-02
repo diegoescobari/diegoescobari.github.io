@@ -117,40 +117,43 @@ permalink: /research/
   }
 
   .pub-meta-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
     flex-wrap: wrap;
     gap: 8px 16px;
     margin-top: 8px;
   }
 
-  .pub-actions {
-    display: flex;
+  .pub-actions,
+  .pub-tags {
+    display: flex !important;
     flex-wrap: wrap;
     gap: 6px;
-    align-items: center;
+    align-items: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
   }
-  
-.pub-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    align-items: center;
-    justify-content: flex-end;
-    margin: 0;
-    margin-left: auto;
+
+  .pub-tags {
+    justify-content: flex-end !important;
+    margin-left: auto !important;
   }
 
   .pub-meta-row .btn-pill,
-  .pub-meta-row .pub-tag-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 28px;
-    line-height: 1.2;
-    margin: 0;
-    box-sizing: border-box;
+  .pub-meta-row .pub-tag-btn,
+  .pub-meta-row a,
+  .pub-meta-row button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    vertical-align: middle !important;
+    height: 26px !important;
+    min-height: 26px !important;
+    padding: 0 10px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
   }
   
   .filter-pill, .pub-tag-btn {
