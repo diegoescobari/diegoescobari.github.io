@@ -116,9 +116,32 @@ permalink: /research/
     }
   }
 
-  
-  .pub-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .pub-meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 8px;
+  }
 
+  .pub-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  
+  .pub-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 0;
+    margin-left: auto;
+  }
+  
   .filter-pill, .pub-tag-btn {
     border: 1px solid #2d6a4f;
     background: transparent;
