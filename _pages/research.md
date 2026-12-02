@@ -196,6 +196,32 @@ permalink: /research/
     cursor: pointer;
   }
   .reset-btn:hover { background: #0f172a; }
+
+  .section-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin-bottom: 16px;
+  }
+
+  .section-header-row h2 {
+    margin: 0 !important;
+  }
+
+  .section-header-row .pub-search {
+    width: 320px !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  @media (max-width: 700px) {
+    .section-header-row .pub-search {
+      width: 100% !important;
+    }
+  }
+  
 </style>
 
 <script>
