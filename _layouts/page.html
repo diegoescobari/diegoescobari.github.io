@@ -2,6 +2,14 @@
 layout: default
 ---
 
-<div>
+<style>
+  .page-full-width p,
+  .page-full-width li,
+  .page-full-width div {
+    max-width: 100% !important;
+  }
+</style>
+
+<div class="page-full-width">
   {{ content }}
 </div>
