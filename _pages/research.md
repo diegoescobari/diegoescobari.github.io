@@ -328,12 +328,13 @@ const maps = { topic: new Map(), method: new Map(), year: new Map(), other: new 
 </script>
 {:/}
 
-<input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
-
 <div id="pubList">
 
 <div class="section-card pub-section">
-<h2>Refereed Journal Articles</h2>
+  <div class="section-header-row">
+    <h2>Refereed Journal Articles</h2>
+    <input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
+  </div>
 
 {% bibliography --query @article %}
 
