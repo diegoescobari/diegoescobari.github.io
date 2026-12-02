@@ -204,6 +204,19 @@ body:not(.home) .page-title,
 body:not(.home) .section-heading:first-child {
   margin-top: 0.25rem;
 }
-  
+
+/* Allow research entries to use the full width of the card */
+.page-research,
+body:has(h2#refereed-journal-articles) {
+  ol,
+  ul,
+  ol > li,
+  ul > li,
+  p,
+  .publication,
+  .paper-item {
+    max-width: 100%;
+  }
+}
 
 
