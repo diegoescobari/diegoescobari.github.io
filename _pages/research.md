@@ -132,14 +132,25 @@ permalink: /research/
     align-items: center;
   }
   
-  .pub-tags {
+.pub-tags {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
     align-items: center;
     justify-content: flex-end;
-    margin-top: 0;
+    margin: 0;
     margin-left: auto;
+  }
+
+  .pub-meta-row .btn-pill,
+  .pub-meta-row .pub-tag-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    line-height: 1.2;
+    margin: 0;
+    box-sizing: border-box;
   }
   
   .filter-pill, .pub-tag-btn {
