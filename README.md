@@ -1,5 +1,7 @@
 # A website template for academics
 
+<!-- Website traffic: https://escobari.goatcounter.com -->
+
 <p align="center">
   <img src="images/screenshots/home-hero.webp" alt="Home page in light and dark mode" width="900">
 </p>
